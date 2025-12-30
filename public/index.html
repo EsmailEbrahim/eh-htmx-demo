@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>htmx Demo</title>
+
+  <!-- htmx -->
+  <script src="./htmx.min.js"></script>
+
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>htmx Demo</h1>
+
+  <button 
+    hx-get="/time"
+    hx-target="#output"
+    hx-swap="innerHTML">
+    Get Current Time
+  </button>
+
+  <div id="output" style="margin-top: 1rem;"></div>
+
+  <hr>
+
+  <p>
+    <a href="/notes.html">Go to CRUD demo →</a>
+  </p>
+
+</body>
+</html>

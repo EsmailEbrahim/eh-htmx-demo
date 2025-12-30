@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>htmx CRUD Demo</title>
+
+  <script src="./htmx.min.js"></script>
+
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 2rem;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    button {
+      margin-left: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>htmx CRUD Demo (Notes)</h1>
+
+  <form
+    hx-post="/notes"
+    hx-target="#notes"
+    hx-swap="innerHTML">
+
+    <input
+      type="text"
+      name="text"
+      placeholder="Write a note"
+      required>
+
+    <button type="submit">Add</button>
+  </form>
+
+  <hr>
+
+  <div
+    id="notes"
+    hx-get="/notes/list"
+    hx-trigger="load"
+    hx-swap="innerHTML">
+  </div>
+
+  <p>
+    <a href="/">← Back to time demo</a>
+  </p>
+
+</body>
+</html>

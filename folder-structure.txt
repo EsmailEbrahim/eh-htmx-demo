@@ -1,0 +1,13 @@
+|   .env
+|   .env.example
+|   .gitignore
+|   folder-structure.txt
+|   package-lock.json
+|   package.json
+|   README.md
+|   server.js
+|           
+\---public
+        htmx.min.js
+        index.html
+        notes.html
