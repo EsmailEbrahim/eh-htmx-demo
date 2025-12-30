@@ -1,4 +1,10 @@
+[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://eh-htmx-demo.onrender.com)
+
 # htmx Demo (Node + Express)
+
+👨‍💻 By **Esmail Ebrahim Hamza** ([@EsmailEbrahim](https://github.com/EsmailEbrahim))
+
+🚀 **Live Demo:** https://eh-htmx-demo.onrender.com
 
 A minimal example project demonstrating **htmx** with a Node.js + Express backend.
 
@@ -83,6 +89,11 @@ http://localhost:3333
 
 ## 🌍 Deployment
 
+### 🔴 Live Demo
+👉 https://eh-htmx-demo.onrender.com
+
+> ⚠️ Note: The demo is hosted on Render’s free tier and may take a few seconds to wake up on first load.
+
 This app is ready to deploy on:
 
 -   Render
@@ -111,6 +122,13 @@ Port is read from `process.env.PORT`, which most platforms provide automatically
     
 -   [https://expressjs.com](https://expressjs.com/)
     
+
+----------
+
+## 👤 Author
+
+**Esmail Ebrahim Hamza**  
+GitHub: [@EsmailEbrahim](https://github.com/EsmailEbrahim)
 
 ----------
 
